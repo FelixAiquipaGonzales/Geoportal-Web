@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geoportal Dark Mode - AIQUIPA </title>
+        <!-- Favicon de respaldo (tu icono actual) -->
+    <link rel="icon" type="image/png" href="icono.png">
+
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Leaflet MiniMap CSS -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/leaflet-minimap/3.6.1/Control.MiniMap.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <div id="sidebar" class="sidebar">
+        <div class="sidebar-header">
+            <h2><i class="fa-solid fa-map-location-dot"></i> Geoportal - XGEOSPACE </h2>
+            <button id="close-sidebar" class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="sidebar-content">
+            <div class="layer-group">
+                <h3><i class="fa-solid fa-map"></i> Mapas Base</h3>
+                <div id="base-layers-list" class="layer-list">
+                    <!-- Base layers will be injected here -->
+                </div>
+            </div>
+
+            <div class="layer-group">
+                <h3><i class="fa-solid fa-layer-group"></i> Capas Temáticas</h3>
+                <div id="overlay-layers-list" class="layer-list">
+                    <!-- Overlays will be injected here -->
+                </div>
+            </div>
+
+            <div class="layer-group">
+                <h3><i class="fa-solid fa-list"></i> Leyenda</h3>
+                <div id="legend-container" class="legend-container">
+                    <!-- Legends will be injected here -->
+                    <p class="empty-legend">Active capas para ver la leyenda.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toggle Sidebar Button -->
+    <button id="sidebar-toggle" class="sidebar-toggle" title="Abrir Capas">
+        <i class="fa-solid fa-layer-group"></i>
+    </button>
+
+    <!-- Map Container -->
+    <div id="map"></div>
+
+    <!-- Coordinates Display -->
+    <div id="coordinates-display" class="coordinates-display">
+        Lat: 0.0000 | Lon: 0.0000
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+    <!-- Leaflet Providers -->
+    <script src="https://unpkg.com/leaflet-providers@latest/leaflet-providers.js"></script>
+
+    <!-- Leaflet MiniMap -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet-minimap/3.6.1/Control.MiniMap.min.js"></script>
+
+    <!-- Main JS -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
