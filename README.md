@@ -30,7 +30,6 @@ Mantente informado sobre nuestros últimos proyectos y avances en tecnologías d
 
 ¿Tienes un proyecto en mente? ¡Contáctanos!
 
-*   📞 **Teléfono:** 904 013 678
 *   📧 **Email:** [aiquipafelix@gmail.com](mailto:aiquipafelix@gmail.com)
 *   📍 **Ubicación:** Lima, Perú
 
